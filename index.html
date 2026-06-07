@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premium семейный гастро‑планер на июнь</title>
+<style>
+:root{--bg:#f5efe7;--paper:#fffdf8;--ink:#241f1c;--muted:#746a60;--green:#315b42;--sage:#dfeadd;--terracotta:#c66b48;--gold:#f0c76a;--rose:#f5e4df;--blue:#e4eef4;--violet:#f0e7f4;--line:#e9ddcc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{min-height:680px;background:linear-gradient(90deg,rgba(36,31,28,.82),rgba(36,31,28,.35)),url('images/cover.jpg') center/cover;display:flex;align-items:center;color:white}
+.hero-inner{max-width:1220px;margin:auto;padding:70px 24px}.label{display:inline-block;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.14);padding:8px 14px;border-radius:999px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+h1{font-family:Georgia,serif;font-size:72px;line-height:.98;margin:22px 0 16px;max-width:900px}.hero p{font-size:21px;max-width:760px;color:#fff6e8}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px;max-width:920px;margin-top:28px}.hero-stat{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.14);backdrop-filter:blur(10px);border-radius:22px;padding:16px}.hero-stat b{display:block;font-size:22px}
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,253,248,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav-inner{max-width:1220px;margin:auto;padding:12px 24px;display:flex;gap:10px;overflow:auto}.nav a{white-space:nowrap;text-decoration:none;color:var(--green);background:#f8efe3;border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-weight:800}
+.container{max-width:1220px;margin:auto;padding:34px 24px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:32px 0 18px}.section-head span{color:var(--terracotta);font-weight:900;text-transform:uppercase;letter-spacing:.08em}h2{font-family:Georgia,serif;color:var(--green);font-size:44px;line-height:1.05;margin:0}.lead{font-size:18px;color:#594f47;max-width:880px}
+.card{background:white;border:1px solid var(--line);border-radius:30px;padding:24px;box-shadow:0 18px 40px rgba(66,45,25,.06)}.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.rules{display:grid;gap:12px}.rule{display:flex;gap:12px;background:#fffaf3;border:1px solid var(--line);border-radius:20px;padding:14px}.rule span{font-size:28px}
+.week-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:18px}.week-nav a{text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px;box-shadow:0 10px 22px rgba(0,0,0,.04)}.week-nav b{display:block;color:var(--terracotta);font-size:24px}
+.prep-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:16px}.prep-card{background:white;border:1px solid var(--line);border-radius:28px;padding:20px;box-shadow:0 14px 30px rgba(0,0,0,.05)}.prep-date{display:inline-block;background:var(--gold);border-radius:999px;padding:6px 12px;font-weight:900}.prep-stats{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.prep-stats span{background:#f8efe3;border-radius:999px;padding:5px 8px;font-size:13px;font-weight:700}.prep-card ol{padding-left:22px}.prep-dishes{display:flex;gap:6px;flex-wrap:wrap}.prep-dishes a{text-decoration:none;background:var(--sage);color:var(--green);border-radius:999px;padding:6px 9px;font-size:13px;font-weight:800}
+.week{margin-top:44px}.cook-blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}.today-cook{background:linear-gradient(135deg,#fffdf8,#fff2d4);border:1px solid #eed9a7;border-radius:30px;padding:22px;box-shadow:0 16px 36px rgba(160,110,30,.08)}.today-cook span{color:var(--terracotta);font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:.08em}.today-cook h3{font-family:Georgia,serif;font-size:28px;margin:5px 0}.cook-stats{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.cook-stats b{background:white;border:1px solid #ead8b4;border-radius:999px;padding:7px 10px}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin:18px 0}.cal-cell{background:white;border:1px solid var(--line);border-radius:24px;padding:10px;min-height:220px;box-shadow:0 12px 26px rgba(0,0,0,.04)}.cal-cell img{width:100%;height:105px;object-fit:cover;border-radius:18px}.cal-date{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-date b{color:var(--terracotta)}.cal-date span{background:#f8efe3;border-radius:999px;padding:4px 8px;font-weight:900}.cal-cell p{font-weight:900;margin:8px 0 2px;line-height:1.2}.cal-cell small{color:var(--muted);display:block;line-height:1.2}.cook-cell{outline:3px solid var(--gold)}
+.week-details{background:white;border:1px solid var(--line);border-radius:28px;padding:18px;margin-top:12px}.week-details summary{cursor:pointer;font-weight:900;color:var(--green)}.day-detail{border-top:1px solid var(--line);padding:18px 0}.day-title{display:flex;justify-content:space-between;gap:12px;align-items:center}.day-title span{color:var(--terracotta);font-weight:900}.day-title h3{font-family:Georgia,serif;font-size:30px;margin:0}.day-title p{margin:2px 0;color:var(--muted)}.cook,.ready{border-radius:999px;padding:7px 10px}.cook{background:var(--gold)}.ready{background:var(--sage);color:var(--green)}.meal-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:12px}.meal-mini{display:grid;grid-template-columns:88px 1fr;gap:10px;align-items:center;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:8px}.meal-mini img{width:88px;height:74px;object-fit:cover;border-radius:15px}.meal-mini span{font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.05em}.meal-mini b{display:block;line-height:1.15}.meal-mini small{display:block;color:var(--muted)}.breakfast{background:#fff7df}.lunch{background:#eef7ed}.snack{background:#f5eaf3}.dinner{background:#edf4f8}
+.recipe-list{display:grid;gap:30px}.recipe-card{display:grid;grid-template-columns:58% 42%;background:white;border:1px solid var(--line);border-radius:34px;overflow:hidden;box-shadow:0 20px 48px rgba(66,45,25,.08)}.recipe-img{position:relative;min-height:520px;background:#eee}.recipe-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.recipe-cat{position:absolute;left:18px;top:18px;background:rgba(255,253,248,.94);border-radius:999px;padding:8px 13px;font-weight:900;color:var(--green)}.recipe-info{padding:28px}.overline{margin:0;color:var(--terracotta);font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:.08em}.recipe-info h3{font-family:Georgia,serif;font-size:36px;line-height:1.05;margin:6px 0 12px}.badges{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.badges span{background:#f8efe3;border:1px solid var(--line);border-radius:999px;padding:6px 9px;font-size:13px;font-weight:800}.nutrition{display:grid;grid-template-columns:1fr;gap:7px;margin-bottom:16px}.nutrition b{background:var(--sage);color:var(--green);border-radius:16px;padding:9px 11px}.cols{display:grid;grid-template-columns:1fr;gap:10px}h4{color:var(--terracotta);margin:8px 0}.ingredients{list-style:none;padding:0;margin:0;display:flex;gap:6px;flex-wrap:wrap}.ingredients li{background:#fffaf3;border:1px solid var(--line);border-radius:999px;padding:6px 9px;font-size:13px;font-weight:700}.steps{padding-left:20px;margin-top:0}.steps li{margin-bottom:6px}.tips p{background:#fbf7ef;border-left:4px solid var(--gold);border-radius:14px;padding:10px;margin:8px 0}.yt{display:inline-block;background:#c4302b;color:white;text-decoration:none;border-radius:999px;padding:11px 16px;font-weight:900;margin-top:8px}
+.shopping{width:100%;border-collapse:collapse;background:white;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 35px rgba(0,0,0,.05)}.shopping th{background:var(--green);color:white;text-align:left;padding:14px}.shopping td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}.note{font-size:13px;color:var(--muted);margin:28px 0}
+@media(max-width:980px){h1{font-size:48px}.intro,.recipe-card{grid-template-columns:1fr}.recipe-img{min-height:340px}.calendar-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.calendar-grid{grid-template-columns:1fr}.hero{min-height:560px}}
+@media print{.nav,.yt{display:none}.hero{min-height:auto;color:#111;background:white}.hero p{color:#333}.recipe-card,.cal-cell,.today-cook,.prep-card,.card{break-inside:avoid;box-shadow:none}}
+</style></head>
+<body>
+<header class="hero"><div class="hero-inner"><span class="label">Premium v3 · июнь · Оренбург</span><h1>Семейный гастро‑планер на 30 дней</h1><p>Календарь питания, дни заготовок, большие food‑фото, БЖУ, стоимость порции и рецепты без сложных терминов.</p><div class="hero-stats"><div class="hero-stat">👨 Мужчина<b>1900–2050 ккал</b></div><div class="hero-stat">👩 Женщина<b>1400–1550 ккал</b></div><div class="hero-stat">👧 Девочка<b>1500–1700 ккал</b></div><div class="hero-stat">💰 Бюджет<b>≈ 32 000 ₽</b></div></div></div></header>
+<nav class="nav"><div class="nav-inner"><a href="#start">Как пользоваться</a><a href="#prep">Заготовки</a><a href="#week-1">Неделя 1</a><a href="#week-2">Неделя 2</a><a href="#week-3">Неделя 3</a><a href="#week-4">Неделя 4</a><a href="#week-5">Неделя 5</a><a href="#recipes">Рецепты</a><a href="#shopping">Закупка</a></div></nav>
+<main class="container">
+<section id="start" class="intro"><div class="card"><h2>Как пользоваться</h2><p class="lead">Сначала откройте неделю и посмотрите календарную сетку. Вверху каждой недели — «что готовим сегодня»: время, количество контейнеров, ориентир бюджета и чек‑лист. Нажмите на блюдо — откроется подробный рецепт.</p><div class="week-nav"><a href="#week-1"><b>1</b>1–7 июня</a><a href="#week-2"><b>2</b>8–14 июня</a><a href="#week-3"><b>3</b>15–21 июня</a><a href="#week-4"><b>4</b>22–28 июня</a><a href="#week-5"><b>5</b>29–30 июня</a></div></div><div class="card rules"><div class="rule"><span>🥡</span><div><b>Готовим блоками</b><br>10 готовок на месяц, каждая на 2–3 дня.</div></div><div class="rule"><span>🍽</span><div><b>Один семейный стол</b><br>Блюда одинаковые, порции разные.</div></div><div class="rule"><span>🔥</span><div><b>Белок в каждом дне</b><br>Так легче худеть без голода.</div></div><div class="rule"><span>👧</span><div><b>Ребенку без дефицита</b><br>В активные дни добавляем фрукт, йогурт или сыр.</div></div></div></section>
+<section id="prep"><div class="section-head"><div><span>Карта месяца</span><h2>Дни заготовок</h2></div></div><div class="prep-grid"><article class="prep-card"><div class="prep-date">1 июня</div><h3>На 1–3 июня</h3><div class="prep-stats"><span>⏱ 1 ч 45 мин</span><span>🥡 12–14</span><span>💰 ≈ 3 200 ₽</span></div><ol><li>Запечь курицу 1,5 кг</li><li>Сварить гречку</li><li>Запечь минтай</li><li>Сделать салатную базу без соли</li><li>Разложить творог и фрукты</li></ol><div class="prep-dishes"><a href='#recipe-buckwheat_chicken'>Курица с гречкой</a><a href='#recipe-fish_potato'>Минтай с картофелем</a><a href='#recipe-oat_berries'>Овсянка с ягодами</a><a href='#recipe-omelet_veg'>Омлет с овощами</a><a href='#recipe-cottage_fruit'>Творог с фруктами</a></div></article><article class="prep-card"><div class="prep-date">4 июня</div><h3>На 4–6 июня</h3><div class="prep-stats"><span>⏱ 1 ч 50 мин</span><span>🥡 10–12</span><span>💰 ≈ 2 900 ₽</span></div><ol><li>Потушить индейку</li><li>Сварить рис</li><li>Сварить чечевичный суп</li><li>Испечь творожную запеканку</li></ol><div class="prep-dishes"><a href='#recipe-turkey_rice'>Индейка с рисом</a><a href='#recipe-lentil_soup'>Чечевичный суп</a><a href='#recipe-casserole'>Творожная запеканка</a><a href='#recipe-kefir_fruit'>Кефир и фрукт</a></div></article><article class="prep-card"><div class="prep-date">7 июня</div><h3>На 7–9 июня</h3><div class="prep-stats"><span>⏱ 1 ч 40 мин</span><span>🥡 10–12</span><span>💰 ≈ 3 100 ₽</span></div><ol><li>Сделать тефтели</li><li>Сварить булгур</li><li>Потушить рагу</li><li>Испечь сырники</li></ol><div class="prep-dishes"><a href='#recipe-meatballs_bulgur'>Тефтели с булгуром</a><a href='#recipe-bean_stew'>Рагу с фасолью</a><a href='#recipe-syrniki'>Сырники из духовки</a><a href='#recipe-yogurt_berries'>Йогурт с ягодами</a></div></article><article class="prep-card"><div class="prep-date">10 июня</div><h3>На 10–12 июня</h3><div class="prep-stats"><span>⏱ 2 ч</span><span>🥡 10–12</span><span>💰 ≈ 3 400 ₽</span></div><ol><li>Потушить говядину</li><li>Сварить гречку</li><li>Заготовить курицу и яйца для боулов</li><li>Подготовить фрукты</li></ol><div class="prep-dishes"><a href='#recipe-beef_buckwheat'>Говядина с гречкой</a><a href='#recipe-chicken_egg_salad'>Боул с курицей</a><a href='#recipe-oat_berries'>Овсянка с ягодами</a><a href='#recipe-cottage_fruit'>Творог с фруктами</a></div></article><article class="prep-card"><div class="prep-date">13 июня</div><h3>На 13–15 июня</h3><div class="prep-stats"><span>⏱ 1 ч 45 мин</span><span>🥡 10–12</span><span>💰 ≈ 3 000 ₽</span></div><ol><li>Сделать плов с индейкой</li><li>Запечь рыбу</li><li>Приготовить омлетную форму</li><li>Разложить перекусы</li></ol><div class="prep-dishes"><a href='#recipe-turkey_pilaf'>Плов с индейкой</a><a href='#recipe-fish_potato'>Минтай с картофелем</a><a href='#recipe-omelet_veg'>Омлет с овощами</a><a href='#recipe-kefir_fruit'>Кефир и фрукт</a></div></article><article class="prep-card"><div class="prep-date">16 июня</div><h3>На 16–18 июня</h3><div class="prep-stats"><span>⏱ 1 ч 35 мин</span><span>🥡 10–12</span><span>💰 ≈ 3 100 ₽</span></div><ol><li>Приготовить курицу и овощи в аэрогриле</li><li>Сварить суп с фрикадельками</li><li>Приготовить запеканку</li><li>Разложить йогурты</li></ol><div class="prep-dishes"><a href='#recipe-air_chicken'>Курица из аэрогриля</a><a href='#recipe-meatball_soup'>Суп с фрикадельками</a><a href='#recipe-casserole'>Творожная запеканка</a><a href='#recipe-yogurt_berries'>Йогурт с ягодами</a></div></article><article class="prep-card"><div class="prep-date">19 июня</div><h3>На 19–21 июня</h3><div class="prep-stats"><span>⏱ 1 ч 50 мин</span><span>🥡 10–12</span><span>💰 ≈ 3 600 ₽</span></div><ol><li>Запечь горбушу</li><li>Сварить рис</li><li>Потушить рагу</li><li>Испечь сырники</li></ol><div class="prep-dishes"><a href='#recipe-pink_salmon'>Горбуша с рисом</a><a href='#recipe-bean_stew'>Рагу с фасолью</a><a href='#recipe-syrniki'>Сырники из духовки</a><a href='#recipe-cottage_fruit'>Творог с фруктами</a></div></article><article class="prep-card"><div class="prep-date">22 июня</div><h3>На 22–24 июня</h3><div class="prep-stats"><span>⏱ 1 ч 30 мин</span><span>🥡 10–12</span><span>💰 ≈ 2 900 ₽</span></div><ol><li>Запечь курицу</li><li>Сварить гречку</li><li>Подготовить пасту с тунцом</li><li>Разложить кефирные перекусы</li></ol><div class="prep-dishes"><a href='#recipe-buckwheat_chicken'>Курица с гречкой</a><a href='#recipe-tuna_pasta'>Паста с тунцом</a><a href='#recipe-oat_berries'>Овсянка с ягодами</a><a href='#recipe-kefir_fruit'>Кефир и фрукт</a></div></article><article class="prep-card"><div class="prep-date">25 июня</div><h3>На 25–27 июня</h3><div class="prep-stats"><span>⏱ 1 ч 45 мин</span><span>🥡 10–12</span><span>💰 ≈ 3 000 ₽</span></div><ol><li>Индейка с рисом</li><li>Чечевичный суп</li><li>Омлетная форма</li><li>Йогуртовые кремы</li></ol><div class="prep-dishes"><a href='#recipe-turkey_rice'>Индейка с рисом</a><a href='#recipe-lentil_soup'>Чечевичный суп</a><a href='#recipe-omelet_veg'>Омлет с овощами</a><a href='#recipe-yogurt_berries'>Йогурт с ягодами</a></div></article><article class="prep-card"><div class="prep-date">28 июня</div><h3>На 28–30 июня</h3><div class="prep-stats"><span>⏱ 1 ч 35 мин</span><span>🥡 8–10</span><span>💰 ≈ 2 400 ₽</span></div><ol><li>Тефтели с булгуром</li><li>Минтай с картофелем</li><li>Запеканка</li><li>Боулы с курицей</li></ol><div class="prep-dishes"><a href='#recipe-meatballs_bulgur'>Тефтели с булгуром</a><a href='#recipe-fish_potato'>Минтай с картофелем</a><a href='#recipe-casserole'>Творожная запеканка</a><a href='#recipe-chicken_egg_salad'>Боул с курицей</a></div></article></div></section>
+<section class="week" id="week-1">
+      <div class="section-head"><span>Неделя 1</span><h2>1–7 июня</h2></div>
+      <div class="cook-blocks"><div class="today-cook"><div><span>День заготовок</span><h3>1 июня · на 1–3 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 45 мин</b><b>🥡 12–14 контейнеров</b><b>💰 ≈ 3 200 ₽</b></div><ol><li>Запечь курицу 1,5 кг</li><li>Сварить гречку</li><li>Запечь минтай</li><li>Сделать салатную базу без соли</li><li>Разложить творог и фрукты</li></ol></div><div class="today-cook"><div><span>День заготовок</span><h3>4 июня · на 4–6 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 50 мин</b><b>🥡 10–12 контейнеров</b><b>💰 ≈ 2 900 ₽</b></div><ol><li>Потушить индейку</li><li>Сварить рис</li><li>Сварить чечевичный суп</li><li>Испечь творожную запеканку</li></ol></div><div class="today-cook"><div><span>День заготовок</span><h3>7 июня · на 7–9 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 40 мин</b><b>🥡 10–12 контейнеров</b><b>💰 ≈ 3 100 ₽</b></div><ol><li>Сделать тефтели</li><li>Сварить булгур</li><li>Потушить рагу</li><li>Испечь сырники</li></ol></div></div>
+      <div class="calendar-grid"><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Пн</b><span>1</span></div>
+      <img src="images/buckwheat_chicken.jpg" alt="">
+      <p>Курица с гречкой</p>
+      <small>Минтай с картофелем</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Вт</b><span>2</span></div>
+      <img src="images/buckwheat_chicken.jpg" alt="">
+      <p>Курица с гречкой</p>
+      <small>Минтай с картофелем</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Ср</b><span>3</span></div>
+      <img src="images/buckwheat_chicken.jpg" alt="">
+      <p>Курица с гречкой</p>
+      <small>Минтай с картофелем</small>
+    </div><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Чт</b><span>4</span></div>
+      <img src="images/turkey_rice.jpg" alt="">
+      <p>Индейка с рисом</p>
+      <small>Чечевичный суп</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Пт</b><span>5</span></div>
+      <img src="images/turkey_rice.jpg" alt="">
+      <p>Индейка с рисом</p>
+      <small>Чечевичный суп</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Сб</b><span>6</span></div>
+      <img src="images/okroshka.jpg" alt="">
+      <p>Окрошка на кефире</p>
+      <small>Кабачковые оладьи</small>
+    </div><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Вс</b><span>7</span></div>
+      <img src="images/meatballs_bulgur.jpg" alt="">
+      <p>Тефтели с булгуром</p>
+      <small>Рагу с фасолью</small>
+    </div></div>
+      <details class="week-details"><summary>Открыть подробное меню недели</summary><article class="day-detail">
+      <div class="day-title"><div><span>Пн</span><h3>1 июня</h3><p>Заготовка: 1 июня на 1–3 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-buckwheat_chicken">
+      <img src="images/buckwheat_chicken.jpg" alt="Курица с гречкой и летним салатом">
+      <span>Обед</span><b>Курица с гречкой</b><small>620 / 470 / 530 ккал</small>
+    </a><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Полдник</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вт</span><h3>2 июня</h3><p>Заготовка: 1 июня на 1–3 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-buckwheat_chicken">
+      <img src="images/buckwheat_chicken.jpg" alt="Курица с гречкой и летним салатом">
+      <span>Обед</span><b>Курица с гречкой</b><small>620 / 470 / 530 ккал</small>
+    </a><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Полдник</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Ср</span><h3>3 июня</h3><p>Заготовка: 1 июня на 1–3 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-buckwheat_chicken">
+      <img src="images/buckwheat_chicken.jpg" alt="Курица с гречкой и летним салатом">
+      <span>Обед</span><b>Курица с гречкой</b><small>620 / 470 / 530 ккал</small>
+    </a><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Полдник</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Чт</span><h3>4 июня</h3><p>Заготовка: 4 июня на 4–6 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-turkey_rice">
+      <img src="images/turkey_rice.jpg" alt="Индейка с рисом и овощами на пару">
+      <span>Обед</span><b>Индейка с рисом</b><small>610 / 460 / 520 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-lentil_soup">
+      <img src="images/lentil_soup.jpg" alt="Чечевичный суп с курицей и зеленью">
+      <span>Ужин</span><b>Чечевичный суп</b><small>560 / 420 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Пт</span><h3>5 июня</h3><p>Заготовка: 4 июня на 4–6 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-turkey_rice">
+      <img src="images/turkey_rice.jpg" alt="Индейка с рисом и овощами на пару">
+      <span>Обед</span><b>Индейка с рисом</b><small>610 / 460 / 520 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-lentil_soup">
+      <img src="images/lentil_soup.jpg" alt="Чечевичный суп с курицей и зеленью">
+      <span>Ужин</span><b>Чечевичный суп</b><small>560 / 420 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Сб</span><h3>6 июня</h3><p>Заготовка: 4 июня на 4–6 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-okroshka">
+      <img src="images/okroshka.jpg" alt="Летняя окрошка на кефире с курицей">
+      <span>Обед</span><b>Окрошка на кефире</b><small>540 / 410 / 500 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-zucchini_fritters">
+      <img src="images/zucchini_fritters.jpg" alt="Кабачковые оладьи с йогуртовым соусом">
+      <span>Ужин</span><b>Кабачковые оладьи</b><small>520 / 390 / 470 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вс</span><h3>7 июня</h3><p>Заготовка: 7 июня на 7–9 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-syrniki">
+      <img src="images/syrniki.jpg" alt="Сырники из духовки с йогуртом">
+      <span>Завтрак</span><b>Сырники из духовки</b><small>470 / 360 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-meatballs_bulgur">
+      <img src="images/meatballs_bulgur.jpg" alt="Куриные тефтели с булгуром в томатном соусе">
+      <span>Обед</span><b>Тефтели с булгуром</b><small>630 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-bean_stew">
+      <img src="images/bean_stew.jpg" alt="Овощное рагу с фасолью и зеленью">
+      <span>Ужин</span><b>Рагу с фасолью</b><small>520 / 390 / 470 ккал</small>
+    </a></div>
+    </article></details>
+    </section><section class="week" id="week-2">
+      <div class="section-head"><span>Неделя 2</span><h2>8–14 июня</h2></div>
+      <div class="cook-blocks"><div class="today-cook"><div><span>День заготовок</span><h3>10 июня · на 10–12 июня</h3></div><div class="cook-stats"><b>⏱ 2 ч</b><b>🥡 10–12 контейнеров</b><b>💰 ≈ 3 400 ₽</b></div><ol><li>Потушить говядину</li><li>Сварить гречку</li><li>Заготовить курицу и яйца для боулов</li><li>Подготовить фрукты</li></ol></div><div class="today-cook"><div><span>День заготовок</span><h3>13 июня · на 13–15 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 45 мин</b><b>🥡 10–12 контейнеров</b><b>💰 ≈ 3 000 ₽</b></div><ol><li>Сделать плов с индейкой</li><li>Запечь рыбу</li><li>Приготовить омлетную форму</li><li>Разложить перекусы</li></ol></div></div>
+      <div class="calendar-grid"><div class="cal-cell ">
+      <div class="cal-date"><b>Пн</b><span>8</span></div>
+      <img src="images/meatballs_bulgur.jpg" alt="">
+      <p>Тефтели с булгуром</p>
+      <small>Рагу с фасолью</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Вт</b><span>9</span></div>
+      <img src="images/meatballs_bulgur.jpg" alt="">
+      <p>Тефтели с булгуром</p>
+      <small>Рагу с фасолью</small>
+    </div><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Ср</b><span>10</span></div>
+      <img src="images/beef_buckwheat.jpg" alt="">
+      <p>Говядина с гречкой</p>
+      <small>Боул с курицей</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Чт</b><span>11</span></div>
+      <img src="images/beef_buckwheat.jpg" alt="">
+      <p>Говядина с гречкой</p>
+      <small>Боул с курицей</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Пт</b><span>12</span></div>
+      <img src="images/beef_buckwheat.jpg" alt="">
+      <p>Говядина с гречкой</p>
+      <small>Окрошка на кефире</small>
+    </div><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Сб</b><span>13</span></div>
+      <img src="images/turkey_pilaf.jpg" alt="">
+      <p>Плов с индейкой</p>
+      <small>Минтай с картофелем</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Вс</b><span>14</span></div>
+      <img src="images/turkey_pilaf.jpg" alt="">
+      <p>Плов с индейкой</p>
+      <small>Минтай с картофелем</small>
+    </div></div>
+      <details class="week-details"><summary>Открыть подробное меню недели</summary><article class="day-detail">
+      <div class="day-title"><div><span>Пн</span><h3>8 июня</h3><p>Заготовка: 7 июня на 7–9 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-syrniki">
+      <img src="images/syrniki.jpg" alt="Сырники из духовки с йогуртом">
+      <span>Завтрак</span><b>Сырники из духовки</b><small>470 / 360 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-meatballs_bulgur">
+      <img src="images/meatballs_bulgur.jpg" alt="Куриные тефтели с булгуром в томатном соусе">
+      <span>Обед</span><b>Тефтели с булгуром</b><small>630 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-bean_stew">
+      <img src="images/bean_stew.jpg" alt="Овощное рагу с фасолью и зеленью">
+      <span>Ужин</span><b>Рагу с фасолью</b><small>520 / 390 / 470 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вт</span><h3>9 июня</h3><p>Заготовка: 7 июня на 7–9 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-syrniki">
+      <img src="images/syrniki.jpg" alt="Сырники из духовки с йогуртом">
+      <span>Завтрак</span><b>Сырники из духовки</b><small>470 / 360 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-meatballs_bulgur">
+      <img src="images/meatballs_bulgur.jpg" alt="Куриные тефтели с булгуром в томатном соусе">
+      <span>Обед</span><b>Тефтели с булгуром</b><small>630 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-bean_stew">
+      <img src="images/bean_stew.jpg" alt="Овощное рагу с фасолью и зеленью">
+      <span>Ужин</span><b>Рагу с фасолью</b><small>520 / 390 / 470 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Ср</span><h3>10 июня</h3><p>Заготовка: 10 июня на 10–12 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-beef_buckwheat">
+      <img src="images/beef_buckwheat.jpg" alt="Томленая говядина с гречкой и овощами">
+      <span>Обед</span><b>Говядина с гречкой</b><small>660 / 490 / 550 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-cottage_fruit">
+      <img src="images/cottage_fruit.jpg" alt="Творог с фруктами и орехами">
+      <span>Полдник</span><b>Творог с фруктами</b><small>330 / 270 / 360 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-chicken_egg_salad">
+      <img src="images/chicken_egg_salad.jpg" alt="Боул с курицей, яйцом и свежими овощами">
+      <span>Ужин</span><b>Боул с курицей</b><small>450 / 350 / 410 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Чт</span><h3>11 июня</h3><p>Заготовка: 10 июня на 10–12 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-beef_buckwheat">
+      <img src="images/beef_buckwheat.jpg" alt="Томленая говядина с гречкой и овощами">
+      <span>Обед</span><b>Говядина с гречкой</b><small>660 / 490 / 550 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-cottage_fruit">
+      <img src="images/cottage_fruit.jpg" alt="Творог с фруктами и орехами">
+      <span>Полдник</span><b>Творог с фруктами</b><small>330 / 270 / 360 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-chicken_egg_salad">
+      <img src="images/chicken_egg_salad.jpg" alt="Боул с курицей, яйцом и свежими овощами">
+      <span>Ужин</span><b>Боул с курицей</b><small>450 / 350 / 410 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Пт</span><h3>12 июня</h3><p>Заготовка: 10 июня на 10–12 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-beef_buckwheat">
+      <img src="images/beef_buckwheat.jpg" alt="Томленая говядина с гречкой и овощами">
+      <span>Обед</span><b>Говядина с гречкой</b><small>660 / 490 / 550 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-cottage_fruit">
+      <img src="images/cottage_fruit.jpg" alt="Творог с фруктами и орехами">
+      <span>Полдник</span><b>Творог с фруктами</b><small>330 / 270 / 360 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-okroshka">
+      <img src="images/okroshka.jpg" alt="Летняя окрошка на кефире с курицей">
+      <span>Ужин</span><b>Окрошка на кефире</b><small>540 / 410 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Сб</span><h3>13 июня</h3><p>Заготовка: 13 июня на 13–15 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Завтрак</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-turkey_pilaf">
+      <img src="images/turkey_pilaf.jpg" alt="Легкий плов с индейкой в мультиварке">
+      <span>Обед</span><b>Плов с индейкой</b><small>640 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вс</span><h3>14 июня</h3><p>Заготовка: 13 июня на 13–15 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Завтрак</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-turkey_pilaf">
+      <img src="images/turkey_pilaf.jpg" alt="Легкий плов с индейкой в мультиварке">
+      <span>Обед</span><b>Плов с индейкой</b><small>640 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article></details>
+    </section><section class="week" id="week-3">
+      <div class="section-head"><span>Неделя 3</span><h2>15–21 июня</h2></div>
+      <div class="cook-blocks"><div class="today-cook"><div><span>День заготовок</span><h3>16 июня · на 16–18 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 35 мин</b><b>🥡 10–12 контейнеров</b><b>💰 ≈ 3 100 ₽</b></div><ol><li>Приготовить курицу и овощи в аэрогриле</li><li>Сварить суп с фрикадельками</li><li>Приготовить запеканку</li><li>Разложить йогурты</li></ol></div><div class="today-cook"><div><span>День заготовок</span><h3>19 июня · на 19–21 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 50 мин</b><b>🥡 10–12 контейнеров</b><b>💰 ≈ 3 600 ₽</b></div><ol><li>Запечь горбушу</li><li>Сварить рис</li><li>Потушить рагу</li><li>Испечь сырники</li></ol></div></div>
+      <div class="calendar-grid"><div class="cal-cell ">
+      <div class="cal-date"><b>Пн</b><span>15</span></div>
+      <img src="images/turkey_pilaf.jpg" alt="">
+      <p>Плов с индейкой</p>
+      <small>Минтай с картофелем</small>
+    </div><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Вт</b><span>16</span></div>
+      <img src="images/air_chicken.jpg" alt="">
+      <p>Курица из аэрогриля</p>
+      <small>Суп с фрикадельками</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Ср</b><span>17</span></div>
+      <img src="images/air_chicken.jpg" alt="">
+      <p>Курица из аэрогриля</p>
+      <small>Суп с фрикадельками</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Чт</b><span>18</span></div>
+      <img src="images/air_chicken.jpg" alt="">
+      <p>Курица из аэрогриля</p>
+      <small>Суп с фрикадельками</small>
+    </div><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Пт</b><span>19</span></div>
+      <img src="images/pink_salmon.jpg" alt="">
+      <p>Горбуша с рисом</p>
+      <small>Рагу с фасолью</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Сб</b><span>20</span></div>
+      <img src="images/pink_salmon.jpg" alt="">
+      <p>Горбуша с рисом</p>
+      <small>Рагу с фасолью</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Вс</b><span>21</span></div>
+      <img src="images/pink_salmon.jpg" alt="">
+      <p>Горбуша с рисом</p>
+      <small>Кабачковые оладьи</small>
+    </div></div>
+      <details class="week-details"><summary>Открыть подробное меню недели</summary><article class="day-detail">
+      <div class="day-title"><div><span>Пн</span><h3>15 июня</h3><p>Заготовка: 13 июня на 13–15 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Завтрак</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-turkey_pilaf">
+      <img src="images/turkey_pilaf.jpg" alt="Легкий плов с индейкой в мультиварке">
+      <span>Обед</span><b>Плов с индейкой</b><small>640 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вт</span><h3>16 июня</h3><p>Заготовка: 16 июня на 16–18 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-air_chicken">
+      <img src="images/air_chicken.jpg" alt="Курица и овощи из аэрогриля">
+      <span>Обед</span><b>Курица из аэрогриля</b><small>610 / 450 / 520 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-meatball_soup">
+      <img src="images/meatball_soup.jpg" alt="Овощной суп с фрикадельками">
+      <span>Ужин</span><b>Суп с фрикадельками</b><small>550 / 410 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Ср</span><h3>17 июня</h3><p>Заготовка: 16 июня на 16–18 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-air_chicken">
+      <img src="images/air_chicken.jpg" alt="Курица и овощи из аэрогриля">
+      <span>Обед</span><b>Курица из аэрогриля</b><small>610 / 450 / 520 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-meatball_soup">
+      <img src="images/meatball_soup.jpg" alt="Овощной суп с фрикадельками">
+      <span>Ужин</span><b>Суп с фрикадельками</b><small>550 / 410 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Чт</span><h3>18 июня</h3><p>Заготовка: 16 июня на 16–18 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-air_chicken">
+      <img src="images/air_chicken.jpg" alt="Курица и овощи из аэрогриля">
+      <span>Обед</span><b>Курица из аэрогриля</b><small>610 / 450 / 520 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-meatball_soup">
+      <img src="images/meatball_soup.jpg" alt="Овощной суп с фрикадельками">
+      <span>Ужин</span><b>Суп с фрикадельками</b><small>550 / 410 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Пт</span><h3>19 июня</h3><p>Заготовка: 19 июня на 19–21 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-syrniki">
+      <img src="images/syrniki.jpg" alt="Сырники из духовки с йогуртом">
+      <span>Завтрак</span><b>Сырники из духовки</b><small>470 / 360 / 430 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-pink_salmon">
+      <img src="images/pink_salmon.jpg" alt="Горбуша с рисом и овощами">
+      <span>Обед</span><b>Горбуша с рисом</b><small>640 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-cottage_fruit">
+      <img src="images/cottage_fruit.jpg" alt="Творог с фруктами и орехами">
+      <span>Полдник</span><b>Творог с фруктами</b><small>330 / 270 / 360 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-bean_stew">
+      <img src="images/bean_stew.jpg" alt="Овощное рагу с фасолью и зеленью">
+      <span>Ужин</span><b>Рагу с фасолью</b><small>520 / 390 / 470 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Сб</span><h3>20 июня</h3><p>Заготовка: 19 июня на 19–21 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-syrniki">
+      <img src="images/syrniki.jpg" alt="Сырники из духовки с йогуртом">
+      <span>Завтрак</span><b>Сырники из духовки</b><small>470 / 360 / 430 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-pink_salmon">
+      <img src="images/pink_salmon.jpg" alt="Горбуша с рисом и овощами">
+      <span>Обед</span><b>Горбуша с рисом</b><small>640 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-cottage_fruit">
+      <img src="images/cottage_fruit.jpg" alt="Творог с фруктами и орехами">
+      <span>Полдник</span><b>Творог с фруктами</b><small>330 / 270 / 360 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-bean_stew">
+      <img src="images/bean_stew.jpg" alt="Овощное рагу с фасолью и зеленью">
+      <span>Ужин</span><b>Рагу с фасолью</b><small>520 / 390 / 470 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вс</span><h3>21 июня</h3><p>Заготовка: 19 июня на 19–21 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-syrniki">
+      <img src="images/syrniki.jpg" alt="Сырники из духовки с йогуртом">
+      <span>Завтрак</span><b>Сырники из духовки</b><small>470 / 360 / 430 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-pink_salmon">
+      <img src="images/pink_salmon.jpg" alt="Горбуша с рисом и овощами">
+      <span>Обед</span><b>Горбуша с рисом</b><small>640 / 470 / 540 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-cottage_fruit">
+      <img src="images/cottage_fruit.jpg" alt="Творог с фруктами и орехами">
+      <span>Полдник</span><b>Творог с фруктами</b><small>330 / 270 / 360 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-zucchini_fritters">
+      <img src="images/zucchini_fritters.jpg" alt="Кабачковые оладьи с йогуртовым соусом">
+      <span>Ужин</span><b>Кабачковые оладьи</b><small>520 / 390 / 470 ккал</small>
+    </a></div>
+    </article></details>
+    </section><section class="week" id="week-4">
+      <div class="section-head"><span>Неделя 4</span><h2>22–28 июня</h2></div>
+      <div class="cook-blocks"><div class="today-cook"><div><span>День заготовок</span><h3>22 июня · на 22–24 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 30 мин</b><b>🥡 10–12 контейнеров</b><b>💰 ≈ 2 900 ₽</b></div><ol><li>Запечь курицу</li><li>Сварить гречку</li><li>Подготовить пасту с тунцом</li><li>Разложить кефирные перекусы</li></ol></div><div class="today-cook"><div><span>День заготовок</span><h3>25 июня · на 25–27 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 45 мин</b><b>🥡 10–12 контейнеров</b><b>💰 ≈ 3 000 ₽</b></div><ol><li>Индейка с рисом</li><li>Чечевичный суп</li><li>Омлетная форма</li><li>Йогуртовые кремы</li></ol></div><div class="today-cook"><div><span>День заготовок</span><h3>28 июня · на 28–30 июня</h3></div><div class="cook-stats"><b>⏱ 1 ч 35 мин</b><b>🥡 8–10 контейнеров</b><b>💰 ≈ 2 400 ₽</b></div><ol><li>Тефтели с булгуром</li><li>Минтай с картофелем</li><li>Запеканка</li><li>Боулы с курицей</li></ol></div></div>
+      <div class="calendar-grid"><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Пн</b><span>22</span></div>
+      <img src="images/buckwheat_chicken.jpg" alt="">
+      <p>Курица с гречкой</p>
+      <small>Паста с тунцом</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Вт</b><span>23</span></div>
+      <img src="images/buckwheat_chicken.jpg" alt="">
+      <p>Курица с гречкой</p>
+      <small>Паста с тунцом</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Ср</b><span>24</span></div>
+      <img src="images/buckwheat_chicken.jpg" alt="">
+      <p>Курица с гречкой</p>
+      <small>Паста с тунцом</small>
+    </div><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Чт</b><span>25</span></div>
+      <img src="images/turkey_rice.jpg" alt="">
+      <p>Индейка с рисом</p>
+      <small>Чечевичный суп</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Пт</b><span>26</span></div>
+      <img src="images/turkey_rice.jpg" alt="">
+      <p>Индейка с рисом</p>
+      <small>Чечевичный суп</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Сб</b><span>27</span></div>
+      <img src="images/turkey_rice.jpg" alt="">
+      <p>Индейка с рисом</p>
+      <small>Чечевичный суп</small>
+    </div><div class="cal-cell cook-cell">
+      <div class="cal-date"><b>Вс</b><span>28</span></div>
+      <img src="images/okroshka.jpg" alt="">
+      <p>Окрошка на кефире</p>
+      <small>Минтай с картофелем</small>
+    </div></div>
+      <details class="week-details"><summary>Открыть подробное меню недели</summary><article class="day-detail">
+      <div class="day-title"><div><span>Пн</span><h3>22 июня</h3><p>Заготовка: 22 июня на 22–24 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-buckwheat_chicken">
+      <img src="images/buckwheat_chicken.jpg" alt="Курица с гречкой и летним салатом">
+      <span>Обед</span><b>Курица с гречкой</b><small>620 / 470 / 530 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-tuna_pasta">
+      <img src="images/tuna_pasta.jpg" alt="Паста с тунцом, томатами и зеленью">
+      <span>Ужин</span><b>Паста с тунцом</b><small>600 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вт</span><h3>23 июня</h3><p>Заготовка: 22 июня на 22–24 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-buckwheat_chicken">
+      <img src="images/buckwheat_chicken.jpg" alt="Курица с гречкой и летним салатом">
+      <span>Обед</span><b>Курица с гречкой</b><small>620 / 470 / 530 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-tuna_pasta">
+      <img src="images/tuna_pasta.jpg" alt="Паста с тунцом, томатами и зеленью">
+      <span>Ужин</span><b>Паста с тунцом</b><small>600 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Ср</span><h3>24 июня</h3><p>Заготовка: 22 июня на 22–24 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-oat_berries">
+      <img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом">
+      <span>Завтрак</span><b>Овсянка с ягодами</b><small>430 / 330 / 390 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-buckwheat_chicken">
+      <img src="images/buckwheat_chicken.jpg" alt="Курица с гречкой и летним салатом">
+      <span>Обед</span><b>Курица с гречкой</b><small>620 / 470 / 530 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-kefir_fruit">
+      <img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец">
+      <span>Полдник</span><b>Кефир и фрукт</b><small>250 / 190 / 280 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-tuna_pasta">
+      <img src="images/tuna_pasta.jpg" alt="Паста с тунцом, томатами и зеленью">
+      <span>Ужин</span><b>Паста с тунцом</b><small>600 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Чт</span><h3>25 июня</h3><p>Заготовка: 25 июня на 25–27 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Завтрак</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-turkey_rice">
+      <img src="images/turkey_rice.jpg" alt="Индейка с рисом и овощами на пару">
+      <span>Обед</span><b>Индейка с рисом</b><small>610 / 460 / 520 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-lentil_soup">
+      <img src="images/lentil_soup.jpg" alt="Чечевичный суп с курицей и зеленью">
+      <span>Ужин</span><b>Чечевичный суп</b><small>560 / 420 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Пт</span><h3>26 июня</h3><p>Заготовка: 25 июня на 25–27 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Завтрак</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-turkey_rice">
+      <img src="images/turkey_rice.jpg" alt="Индейка с рисом и овощами на пару">
+      <span>Обед</span><b>Индейка с рисом</b><small>610 / 460 / 520 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-lentil_soup">
+      <img src="images/lentil_soup.jpg" alt="Чечевичный суп с курицей и зеленью">
+      <span>Ужин</span><b>Чечевичный суп</b><small>560 / 420 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Сб</span><h3>27 июня</h3><p>Заготовка: 25 июня на 25–27 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-omelet_veg">
+      <img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром">
+      <span>Завтрак</span><b>Омлет с овощами</b><small>450 / 350 / 400 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-turkey_rice">
+      <img src="images/turkey_rice.jpg" alt="Индейка с рисом и овощами на пару">
+      <span>Обед</span><b>Индейка с рисом</b><small>610 / 460 / 520 ккал</small>
+    </a><a class="meal-mini snack" href="#recipe-yogurt_berries">
+      <img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами">
+      <span>Полдник</span><b>Йогурт с ягодами</b><small>260 / 210 / 290 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-lentil_soup">
+      <img src="images/lentil_soup.jpg" alt="Чечевичный суп с курицей и зеленью">
+      <span>Ужин</span><b>Чечевичный суп</b><small>560 / 420 / 500 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вс</span><h3>28 июня</h3><p>Заготовка: 28 июня на 28–30 июня</p></div><b class="cook">🥡 готовка</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-okroshka">
+      <img src="images/okroshka.jpg" alt="Летняя окрошка на кефире с курицей">
+      <span>Обед</span><b>Окрошка на кефире</b><small>540 / 410 / 500 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-chicken_egg_salad">
+      <img src="images/chicken_egg_salad.jpg" alt="Боул с курицей, яйцом и свежими овощами">
+      <span>Полдник</span><b>Боул с курицей</b><small>450 / 350 / 410 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article></details>
+    </section><section class="week" id="week-5">
+      <div class="section-head"><span>Неделя 5</span><h2>29–30 июня</h2></div>
+      <div class="cook-blocks"></div>
+      <div class="calendar-grid"><div class="cal-cell ">
+      <div class="cal-date"><b>Пн</b><span>29</span></div>
+      <img src="images/meatballs_bulgur.jpg" alt="">
+      <p>Тефтели с булгуром</p>
+      <small>Минтай с картофелем</small>
+    </div><div class="cal-cell ">
+      <div class="cal-date"><b>Вт</b><span>30</span></div>
+      <img src="images/meatballs_bulgur.jpg" alt="">
+      <p>Тефтели с булгуром</p>
+      <small>Минтай с картофелем</small>
+    </div></div>
+      <details class="week-details"><summary>Открыть подробное меню недели</summary><article class="day-detail">
+      <div class="day-title"><div><span>Пн</span><h3>29 июня</h3><p>Заготовка: 28 июня на 28–30 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-meatballs_bulgur">
+      <img src="images/meatballs_bulgur.jpg" alt="Куриные тефтели с булгуром в томатном соусе">
+      <span>Обед</span><b>Тефтели с булгуром</b><small>630 / 470 / 540 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-chicken_egg_salad">
+      <img src="images/chicken_egg_salad.jpg" alt="Боул с курицей, яйцом и свежими овощами">
+      <span>Полдник</span><b>Боул с курицей</b><small>450 / 350 / 410 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article><article class="day-detail">
+      <div class="day-title"><div><span>Вт</span><h3>30 июня</h3><p>Заготовка: 28 июня на 28–30 июня</p></div><b class="ready">готово из контейнеров</b></div>
+      <div class="meal-row"><a class="meal-mini breakfast" href="#recipe-casserole">
+      <img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом">
+      <span>Завтрак</span><b>Творожная запеканка</b><small>460 / 350 / 430 ккал</small>
+    </a><a class="meal-mini lunch" href="#recipe-meatballs_bulgur">
+      <img src="images/meatballs_bulgur.jpg" alt="Куриные тефтели с булгуром в томатном соусе">
+      <span>Обед</span><b>Тефтели с булгуром</b><small>630 / 470 / 540 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-chicken_egg_salad">
+      <img src="images/chicken_egg_salad.jpg" alt="Боул с курицей, яйцом и свежими овощами">
+      <span>Полдник</span><b>Боул с курицей</b><small>450 / 350 / 410 ккал</small>
+    </a><a class="meal-mini dinner" href="#recipe-fish_potato">
+      <img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом">
+      <span>Ужин</span><b>Минтай с картофелем</b><small>590 / 440 / 510 ккал</small>
+    </a></div>
+    </article></details>
+    </section>
+<section id="recipes"><div class="section-head"><div><span>Каталог</span><h2>Рецепты с большими фото</h2></div></div><div class="recipe-list"><article class="recipe-card" id="recipe-oat_berries">
+      <div class="recipe-img"><img src="images/oat_berries.jpg" alt="Овсянка с ягодами и йогуртом"><div class="recipe-cat">Завтрак</div></div>
+      <div class="recipe-info">
+        <p class="overline">10 мин · ≈ 65 ₽/порция</p>
+        <h3>Овсянка с ягодами и йогуртом</h3>
+        <div class="badges"><span>👧 любят дети</span><span>⚡ 10 минут</span><span>💰 бюджетно</span><span>🥡 частично заранее</span></div>
+        <div class="nutrition"><b>🔥 430 / 330 / 390 ккал</b><b>БЖУ: Б 18 • Ж 10 • У 58</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>овсянка 70/50/55 г</li><li>молоко + вода 250/200/220 мл</li><li>йогурт 80/60/80 г</li><li>ягоды или яблоко 100 г</li><li>орехи 10/5/8 г</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Смешать молоко и воду 1:1, довести до кипения.</li><li>Всыпать овсянку и варить 5–7 минут.</li><li>Дать постоять 2 минуты под крышкой.</li><li>Добавить йогурт, ягоды и орехи.</li><li>Ребенку можно добавить половину банана.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Сухую смесь и ягоды можно разложить заранее, варить лучше утром.</p><p><b>Замена:</b> Ягоды → яблоко, банан или сезонная клубника.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BE%D0%B2%D1%81%D1%8F%D0%BD%D0%BA%D0%B0+%D1%81+%D1%8F%D0%B3%D0%BE%D0%B4%D0%B0%D0%BC%D0%B8+%D0%B8+%D0%B9%D0%BE%D0%B3%D1%83%D1%80%D1%82%D0%BE%D0%BC+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-buckwheat_chicken">
+      <div class="recipe-img"><img src="images/buckwheat_chicken.jpg" alt="Курица с гречкой и летним салатом"><div class="recipe-cat">Обед</div></div>
+      <div class="recipe-info">
+        <p class="overline">35 мин · ≈ 145 ₽/порция</p>
+        <h3>Курица с гречкой и летним салатом</h3>
+        <div class="badges"><span>🔥 высокий белок</span><span>🥡 3 дня</span><span>💰 бюджетно</span></div>
+        <div class="nutrition"><b>🔥 620 / 470 / 530 ккал</b><b>БЖУ: Б 42 • Ж 16 • У 66</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>курица готовая 180/130/140 г</li><li>гречка готовая 180/120/140 г</li><li>огурец</li><li>томат</li><li>капуста</li><li>зелень</li><li>масло 1 ч. л.</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Курицу замариновать в паприке, чесноке и ложке йогурта.</li><li>Запечь 22–28 минут при 190°C.</li><li>Гречку сварить 1:2 с водой.</li><li>Овощи нарезать крупно.</li><li>Разложить гречку и курицу вместе, салат отдельно.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Курица и гречка — 3 дня, салат без соли отдельно.</p><p><b>Замена:</b> Курица → индейка или бедро без кожи.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B0+%D1%81+%D0%B3%D1%80%D0%B5%D1%87%D0%BA%D0%BE%D0%B9+%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5+%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-omelet_veg">
+      <div class="recipe-img"><img src="images/omelet_veg.jpg" alt="Омлет с томатами, зеленью и сыром"><div class="recipe-cat">Завтрак</div></div>
+      <div class="recipe-info">
+        <p class="overline">20 мин · ≈ 85 ₽/порция</p>
+        <h3>Омлет с томатами, зеленью и сыром</h3>
+        <div class="badges"><span>🔥 высокий белок</span><span>👧 мягкий вкус</span><span>🥡 на 2 дня</span></div>
+        <div class="nutrition"><b>🔥 450 / 350 / 400 ккал</b><b>БЖУ: Б 27 • Ж 24 • У 12</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>яйца 3/2/2 шт.</li><li>молоко 70/50/60 мл</li><li>помидор</li><li>зелень</li><li>сыр 25/15/20 г</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Разогреть духовку до 180°C.</li><li>Взбить яйца с молоком и зеленью.</li><li>В форму положить томаты.</li><li>Залить яичной смесью, сверху сыр.</li><li>Запекать 15–20 минут.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Можно запечь на 2 дня, хранить в холодильнике.</p><p><b>Замена:</b> Сыр → творожный сыр или без сыра при экономии.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BE%D0%BC%D0%BB%D0%B5%D1%82+%D1%81+%D0%BE%D0%B2%D0%BE%D1%89%D0%B0%D0%BC%D0%B8+%D0%B2+%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BA%D0%B5+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-fish_potato">
+      <div class="recipe-img"><img src="images/fish_potato.jpg" alt="Минтай с лимоном, картофелем и капустным салатом"><div class="recipe-cat">Ужин</div></div>
+      <div class="recipe-info">
+        <p class="overline">35 мин · ≈ 150 ₽/порция</p>
+        <h3>Минтай с лимоном, картофелем и капустным салатом</h3>
+        <div class="badges"><span>💰 бюджетно</span><span>🐟 рыба</span><span>🌿 легко</span></div>
+        <div class="nutrition"><b>🔥 590 / 440 / 510 ккал</b><b>БЖУ: Б 36 • Ж 13 • У 64</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>минтай/хек</li><li>картофель</li><li>лимон</li><li>капуста</li><li>морковь</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Рыбу обсушить, добавить лимон и специи.</li><li>Запечь 18–22 минуты при 190°C.</li><li>Картофель отварить или запечь дольками.</li><li>Капусту нашинковать с морковью.</li><li>Салат заправить перед едой.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Рыбу лучше съесть за 1–2 дня.</p><p><b>Замена:</b> Минтай → хек, треска или горбуша по акции.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BC%D0%B8%D0%BD%D1%82%D0%B0%D0%B9+%D0%B2+%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BA%D0%B5+%D1%81+%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D0%B5%D0%BC+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-casserole">
+      <div class="recipe-img"><img src="images/casserole.jpg" alt="Творожная запеканка с ягодным соусом"><div class="recipe-cat">Завтрак</div></div>
+      <div class="recipe-info">
+        <p class="overline">40 мин · ≈ 95 ₽/порция</p>
+        <h3>Творожная запеканка с ягодным соусом</h3>
+        <div class="badges"><span>👧 любят дети</span><span>🥡 3 дня</span><span>🍰 вместо сладкого</span></div>
+        <div class="nutrition"><b>🔥 460 / 350 / 430 ккал</b><b>БЖУ: Б 32 • Ж 14 • У 42</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>творог 600 г</li><li>яйца 2 шт.</li><li>манка/овсяная мука 3 ст. л.</li><li>йогурт 2 ст. л.</li><li>ягоды 200 г</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Смешать творог, яйца, йогурт и манку.</li><li>Оставить массу на 10 минут.</li><li>Выложить в форму.</li><li>Запекать 30–35 минут при 180°C.</li><li>Ягоды прогреть и подать как соус.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Нарезать порционно, хранить до 3 дней.</p><p><b>Замена:</b> Ягоды → яблочное пюре или банан.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D1%82%D0%B2%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F+%D0%B7%D0%B0%D0%BF%D0%B5%D0%BA%D0%B0%D0%BD%D0%BA%D0%B0+%D0%B1%D0%B5%D0%B7+%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%B0+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-turkey_rice">
+      <div class="recipe-img"><img src="images/turkey_rice.jpg" alt="Индейка с рисом и овощами на пару"><div class="recipe-cat">Обед</div></div>
+      <div class="recipe-info">
+        <p class="overline">45 мин · ≈ 170 ₽/порция</p>
+        <h3>Индейка с рисом и овощами на пару</h3>
+        <div class="badges"><span>🔥 высокий белок</span><span>🥡 3 дня</span><span>🌿 легко</span></div>
+        <div class="nutrition"><b>🔥 610 / 460 / 520 ккал</b><b>БЖУ: Б 40 • Ж 13 • У 70</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>индейка</li><li>рис</li><li>морковь</li><li>кабачок</li><li>лук</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Нарезать индейку кусочками.</li><li>Потушить с луком и морковью в мультиварке.</li><li>Рис сварить отдельно.</li><li>Овощи приготовить на пару.</li><li>Перед подачей добавить зелень.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Рис, индейку и овощи хранить раздельно.</p><p><b>Замена:</b> Индейка → курица, рис → булгур.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%B8%D0%BD%D0%B4%D0%B5%D0%B9%D0%BA%D0%B0+%D1%81+%D1%80%D0%B8%D1%81%D0%BE%D0%BC+%D0%B8+%D0%BE%D0%B2%D0%BE%D1%89%D0%B0%D0%BC%D0%B8+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-kefir_fruit">
+      <div class="recipe-img"><img src="images/kefir_fruit.jpg" alt="Кефир, фрукт и цельнозерновой хлебец"><div class="recipe-cat">Полдник</div></div>
+      <div class="recipe-info">
+        <p class="overline">2 мин · ≈ 55 ₽/порция</p>
+        <h3>Кефир, фрукт и цельнозерновой хлебец</h3>
+        <div class="badges"><span>⚡ 2 минуты</span><span>🎒 с собой</span><span>💰 бюджетно</span></div>
+        <div class="nutrition"><b>🔥 250 / 190 / 280 ккал</b><b>БЖУ: Б 11 • Ж 7 • У 34</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>кефир</li><li>яблоко/банан</li><li>хлебец</li><li>сыр по желанию ребенку</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Налить кефир.</li><li>Добавить фрукт.</li><li>Если до ужина больше 3 часов — добавить хлебец.</li><li>Ребенку после активности можно добавить сыр.</li><li>Не заменять этим полноценный обед.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Удобно брать с собой.</p><p><b>Замена:</b> Кефир → ряженка без сахара или йогурт.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B9+%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%83%D1%81+%D0%BA%D0%B5%D1%84%D0%B8%D1%80+%D1%84%D1%80%D1%83%D0%BA%D1%82+%D1%85%D0%BB%D0%B5%D0%B1%D1%86%D1%8B+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-lentil_soup">
+      <div class="recipe-img"><img src="images/lentil_soup.jpg" alt="Чечевичный суп с курицей и зеленью"><div class="recipe-cat">Обед</div></div>
+      <div class="recipe-info">
+        <p class="overline">35 мин · ≈ 115 ₽/порция</p>
+        <h3>Чечевичный суп с курицей и зеленью</h3>
+        <div class="badges"><span>💰 бюджетно</span><span>🥶 можно заморозить</span><span>🌿 суп</span></div>
+        <div class="nutrition"><b>🔥 560 / 420 / 500 ккал</b><b>БЖУ: Б 34 • Ж 12 • У 58</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>курица</li><li>красная чечевица</li><li>картофель</li><li>морковь</li><li>лук</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Сварить легкий куриный бульон.</li><li>Добавить картофель, морковь и лук.</li><li>Через 10 минут всыпать чечевицу.</li><li>Варить 20–25 минут.</li><li>В конце добавить зелень.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Хранить 2 дня, часть можно заморозить.</p><p><b>Замена:</b> Чечевица → горох колотый, но варить дольше.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D1%87%D0%B5%D1%87%D0%B5%D0%B2%D0%B8%D1%87%D0%BD%D1%8B%D0%B9+%D1%81%D1%83%D0%BF+%D1%81+%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-okroshka">
+      <div class="recipe-img"><img src="images/okroshka.jpg" alt="Летняя окрошка на кефире с курицей"><div class="recipe-cat">Обед</div></div>
+      <div class="recipe-info">
+        <p class="overline">25 мин · ≈ 120 ₽/порция</p>
+        <h3>Летняя окрошка на кефире с курицей</h3>
+        <div class="badges"><span>☀️ летнее</span><span>🥡 нарезка заранее</span><span>🌿 свежо</span></div>
+        <div class="nutrition"><b>🔥 540 / 410 / 500 ккал</b><b>БЖУ: Б 32 • Ж 14 • У 52</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>кефир</li><li>курица</li><li>яйцо</li><li>огурец</li><li>редис</li><li>картофель</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Отварить картофель, яйца и курицу.</li><li>Нарезать огурец, редис, зелень.</li><li>Смешать основу без кефира.</li><li>Перед подачей залить кефиром.</li><li>Посолить мягко, ребенку без лишней соли.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Нарезку хранить отдельно, кефир добавлять перед едой.</p><p><b>Замена:</b> Кефир → айран без сахара.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BE%D0%BA%D1%80%D0%BE%D1%88%D0%BA%D0%B0+%D0%BD%D0%B0+%D0%BA%D0%B5%D1%84%D0%B8%D1%80%D0%B5+%D1%81+%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-zucchini_fritters">
+      <div class="recipe-img"><img src="images/zucchini_fritters.jpg" alt="Кабачковые оладьи с йогуртовым соусом"><div class="recipe-cat">Ужин</div></div>
+      <div class="recipe-info">
+        <p class="overline">30 мин · ≈ 95 ₽/порция</p>
+        <h3>Кабачковые оладьи с йогуртовым соусом</h3>
+        <div class="badges"><span>☀️ сезонное</span><span>👧 любят дети</span><span>💰 бюджетно</span></div>
+        <div class="nutrition"><b>🔥 520 / 390 / 470 ккал</b><b>БЖУ: Б 20 • Ж 18 • У 62</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>кабачок</li><li>яйцо</li><li>мука/овсяные хлопья</li><li>йогурт</li><li>чеснок</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Кабачок натереть и отжать лишнюю жидкость.</li><li>Добавить яйцо, муку и зелень.</li><li>Сформировать оладьи.</li><li>Запечь в духовке или аэрогриле.</li><li>Подать с йогуртовым соусом.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Лучше есть свежими, но можно хранить 1–2 дня.</p><p><b>Замена:</b> Кабачок → цветная капуста или морковь.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BA%D0%B0%D0%B1%D0%B0%D1%87%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5+%D0%BE%D0%BB%D0%B0%D0%B4%D1%8C%D0%B8+%D0%B2+%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BA%D0%B5+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-syrniki">
+      <div class="recipe-img"><img src="images/syrniki.jpg" alt="Сырники из духовки с йогуртом"><div class="recipe-cat">Завтрак</div></div>
+      <div class="recipe-info">
+        <p class="overline">30 мин · ≈ 90 ₽/порция</p>
+        <h3>Сырники из духовки с йогуртом</h3>
+        <div class="badges"><span>👧 любят дети</span><span>🥶 можно заморозить</span><span>🍓 красиво</span></div>
+        <div class="nutrition"><b>🔥 470 / 360 / 430 ккал</b><b>БЖУ: Б 30 • Ж 16 • У 45</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>творог 500 г</li><li>яйцо 1 шт.</li><li>мука 3–4 ст. л.</li><li>ваниль</li><li>йогурт и ягоды</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Размять творог вилкой.</li><li>Добавить яйцо, ваниль и муку.</li><li>Сформировать сырники влажными руками.</li><li>Выложить на пергамент.</li><li>Запекать 18–22 минуты при 180°C.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Можно заморозить сырыми или готовыми.</p><p><b>Замена:</b> Мука → рисовая, овсяная или обычная.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D1%81%D1%8B%D1%80%D0%BD%D0%B8%D0%BA%D0%B8+%D0%B2+%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BA%D0%B5+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-meatballs_bulgur">
+      <div class="recipe-img"><img src="images/meatballs_bulgur.jpg" alt="Куриные тефтели с булгуром в томатном соусе"><div class="recipe-cat">Обед</div></div>
+      <div class="recipe-info">
+        <p class="overline">45 мин · ≈ 150 ₽/порция</p>
+        <h3>Куриные тефтели с булгуром в томатном соусе</h3>
+        <div class="badges"><span>👧 любят дети</span><span>🥡 3 дня</span><span>🔥 сытно</span></div>
+        <div class="nutrition"><b>🔥 630 / 470 / 540 ккал</b><b>БЖУ: Б 39 • Ж 18 • У 68</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>куриный фарш</li><li>булгур</li><li>томатная паста</li><li>лук</li><li>морковь</li><li>яйцо</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Смешать фарш, яйцо, лук и специи.</li><li>Сформировать тефтели.</li><li>Сделать соус из томатной пасты, моркови и воды.</li><li>Тушить тефтели 25–30 минут.</li><li>Булгур сварить отдельно.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Отлично подходит для контейнеров на 3 дня.</p><p><b>Замена:</b> Булгур → гречка или рис.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BA%D1%83%D1%80%D0%B8%D0%BD%D1%8B%D0%B5+%D1%82%D0%B5%D1%84%D1%82%D0%B5%D0%BB%D0%B8+%D1%81+%D0%B1%D1%83%D0%BB%D0%B3%D1%83%D1%80%D0%BE%D0%BC+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-yogurt_berries">
+      <div class="recipe-img"><img src="images/yogurt_berries.jpg" alt="Йогуртовый крем с ягодами"><div class="recipe-cat">Полдник</div></div>
+      <div class="recipe-info">
+        <p class="overline">5 мин · ≈ 80 ₽/порция</p>
+        <h3>Йогуртовый крем с ягодами</h3>
+        <div class="badges"><span>👧 любят дети</span><span>⚡ 5 минут</span><span>🍓 десерт</span></div>
+        <div class="nutrition"><b>🔥 260 / 210 / 290 ккал</b><b>БЖУ: Б 15 • Ж 7 • У 32</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>натуральный йогурт</li><li>ягоды</li><li>семена/орехи</li><li>банан по желанию</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Выложить йогурт в креманку.</li><li>Добавить ягоды.</li><li>Для ребенка можно взбить с бананом.</li><li>Сверху добавить семена или орехи.</li><li>Подавать охлажденным.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Готовится быстро, ягоды можно держать замороженными.</p><p><b>Замена:</b> Ягоды → яблоко, груша, клубника.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%B9%D0%BE%D0%B3%D1%83%D1%80%D1%82+%D1%81+%D1%8F%D0%B3%D0%BE%D0%B4%D0%B0%D0%BC%D0%B8+%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B9+%D0%B4%D0%B5%D1%81%D0%B5%D1%80%D1%82+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-bean_stew">
+      <div class="recipe-img"><img src="images/bean_stew.jpg" alt="Овощное рагу с фасолью и зеленью"><div class="recipe-cat">Ужин</div></div>
+      <div class="recipe-info">
+        <p class="overline">35 мин · ≈ 105 ₽/порция</p>
+        <h3>Овощное рагу с фасолью и зеленью</h3>
+        <div class="badges"><span>🌿 овощи</span><span>💰 бюджетно</span><span>🥡 3 дня</span></div>
+        <div class="nutrition"><b>🔥 520 / 390 / 470 ккал</b><b>БЖУ: Б 20 • Ж 12 • У 72</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>кабачок</li><li>капуста</li><li>морковь</li><li>лук</li><li>фасоль</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Овощи нарезать крупно.</li><li>Сложить в мультиварку.</li><li>Добавить специи и немного воды.</li><li>Тушить 25–30 минут.</li><li>Фасоль добавить за 10 минут до готовности.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Хранится 2–3 дня.</p><p><b>Замена:</b> Фасоль → нут или чечевица.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BE%D0%B2%D0%BE%D1%89%D0%BD%D0%BE%D0%B5+%D1%80%D0%B0%D0%B3%D1%83+%D1%81+%D1%84%D0%B0%D1%81%D0%BE%D0%BB%D1%8C%D1%8E+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-beef_buckwheat">
+      <div class="recipe-img"><img src="images/beef_buckwheat.jpg" alt="Томленая говядина с гречкой и овощами"><div class="recipe-cat">Обед</div></div>
+      <div class="recipe-info">
+        <p class="overline">2 часа · ≈ 220 ₽/порция</p>
+        <h3>Томленая говядина с гречкой и овощами</h3>
+        <div class="badges"><span>🔥 высокий белок</span><span>🥶 можно заморозить</span><span>🏋 для зала</span></div>
+        <div class="nutrition"><b>🔥 660 / 490 / 550 ккал</b><b>БЖУ: Б 43 • Ж 22 • У 58</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>говядина</li><li>гречка</li><li>морковь</li><li>лук</li><li>лавровый лист</li><li>огурец/зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Нарезать говядину кубиками.</li><li>Сложить в мультиварку с луком и морковью.</li><li>Добавить немного воды и специи.</li><li>Томить 1,5–2 часа.</li><li>Подать с гречкой и свежими овощами.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Можно готовить двойную порцию и замораживать.</p><p><b>Замена:</b> Говядина → куриная печень 1 раз в неделю.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D1%82%D1%83%D1%88%D0%B5%D0%BD%D0%B0%D1%8F+%D0%B3%D0%BE%D0%B2%D1%8F%D0%B4%D0%B8%D0%BD%D0%B0+%D1%81+%D0%B3%D1%80%D0%B5%D1%87%D0%BA%D0%BE%D0%B9+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-cottage_fruit">
+      <div class="recipe-img"><img src="images/cottage_fruit.jpg" alt="Творог с фруктами и орехами"><div class="recipe-cat">Полдник</div></div>
+      <div class="recipe-info">
+        <p class="overline">5 мин · ≈ 75 ₽/порция</p>
+        <h3>Творог с фруктами и орехами</h3>
+        <div class="badges"><span>⚡ 5 минут</span><span>🔥 белок</span><span>🍎 без сладостей</span></div>
+        <div class="nutrition"><b>🔥 330 / 270 / 360 ккал</b><b>БЖУ: Б 24 • Ж 12 • У 30</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>творог 2–5%</li><li>яблоко/банан/ягоды</li><li>орехи</li><li>йогурт</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Выложить творог в миску.</li><li>Добавить ложку йогурта для мягкости.</li><li>Нарезать фрукт.</li><li>Посыпать ореховой крошкой.</li><li>Для ребенка можно взбить в крем.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Творог разложить заранее, фрукты добавлять в день подачи.</p><p><b>Замена:</b> Творог → греческий йогурт.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D1%82%D0%B2%D0%BE%D1%80%D0%BE%D0%B3+%D1%81+%D1%84%D1%80%D1%83%D0%BA%D1%82%D0%B0%D0%BC%D0%B8+%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B9+%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%83%D1%81+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-chicken_egg_salad">
+      <div class="recipe-img"><img src="images/chicken_egg_salad.jpg" alt="Боул с курицей, яйцом и свежими овощами"><div class="recipe-cat">Ужин</div></div>
+      <div class="recipe-info">
+        <p class="overline">15 мин · ≈ 130 ₽/порция</p>
+        <h3>Боул с курицей, яйцом и свежими овощами</h3>
+        <div class="badges"><span>⚡ 15 минут</span><span>🔥 высокий белок</span><span>🌿 легко</span></div>
+        <div class="nutrition"><b>🔥 450 / 350 / 410 ккал</b><b>БЖУ: Б 35 • Ж 18 • У 24</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>курица</li><li>яйцо</li><li>огурец</li><li>помидор</li><li>капуста/салат</li><li>йогуртовая заправка</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Заранее отварить яйца и приготовить курицу.</li><li>Овощи нарезать крупно.</li><li>Сделать соус из йогурта, зелени и чеснока.</li><li>Собрать боул слоями.</li><li>Солить перед едой.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Белок хранить отдельно, овощи нарезать перед подачей.</p><p><b>Замена:</b> Курица → тунец или индейка.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%B1%D0%BE%D1%83%D0%BB+%D1%81+%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B5%D0%B9+%D1%8F%D0%B9%D1%86%D0%BE%D0%BC+%D0%BE%D0%B2%D0%BE%D1%89%D0%B0%D0%BC%D0%B8+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-turkey_pilaf">
+      <div class="recipe-img"><img src="images/turkey_pilaf.jpg" alt="Легкий плов с индейкой в мультиварке"><div class="recipe-cat">Обед</div></div>
+      <div class="recipe-info">
+        <p class="overline">50 мин · ≈ 160 ₽/порция</p>
+        <h3>Легкий плов с индейкой в мультиварке</h3>
+        <div class="badges"><span>👧 любят дети</span><span>🥡 3 дня</span><span>🍚 семейное</span></div>
+        <div class="nutrition"><b>🔥 640 / 470 / 540 ккал</b><b>БЖУ: Б 36 • Ж 17 • У 76</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>индейка</li><li>рис</li><li>морковь</li><li>лук</li><li>чеснок</li><li>специи</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Потушить индейку с луком.</li><li>Добавить морковь и специи.</li><li>Всыпать промытый рис.</li><li>Добавить воду и чеснок.</li><li>Готовить на режиме «Плов» или «Рис».</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Хорошо хранится 2–3 дня.</p><p><b>Замена:</b> Индейка → курица, рис → бурый рис.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BF%D0%BB%D0%BE%D0%B2+%D1%81+%D0%B8%D0%BD%D0%B4%D0%B5%D0%B9%D0%BA%D0%BE%D0%B9+%D0%B2+%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%B2%D0%B0%D1%80%D0%BA%D0%B5+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-air_chicken">
+      <div class="recipe-img"><img src="images/air_chicken.jpg" alt="Курица и овощи из аэрогриля"><div class="recipe-cat">Ужин</div></div>
+      <div class="recipe-info">
+        <p class="overline">35 мин · ≈ 155 ₽/порция</p>
+        <h3>Курица и овощи из аэрогриля</h3>
+        <div class="badges"><span>🔥 высокий белок</span><span>⚡ быстро</span><span>🥡 2–3 дня</span></div>
+        <div class="nutrition"><b>🔥 610 / 450 / 520 ккал</b><b>БЖУ: Б 42 • Ж 18 • У 52</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>курица</li><li>кабачок</li><li>морковь/перец</li><li>йогурт</li><li>чеснок</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Сделать маринад из йогурта, чеснока и паприки.</li><li>Замариновать курицу на 20 минут.</li><li>Овощи нарезать крупно.</li><li>Готовить в аэрогриле до румяности.</li><li>Подать с йогуртовым соусом.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Курица — 3 дня, овощи лучше на 1–2 дня.</p><p><b>Замена:</b> Аэрогриль → духовка 190°C.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BA%D1%83%D1%80%D0%B8%D1%86%D0%B0+%D1%81+%D0%BE%D0%B2%D0%BE%D1%89%D0%B0%D0%BC%D0%B8+%D0%B2+%D0%B0%D1%8D%D1%80%D0%BE%D0%B3%D1%80%D0%B8%D0%BB%D0%B5+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-meatball_soup">
+      <div class="recipe-img"><img src="images/meatball_soup.jpg" alt="Овощной суп с фрикадельками"><div class="recipe-cat">Ужин</div></div>
+      <div class="recipe-info">
+        <p class="overline">35 мин · ≈ 120 ₽/порция</p>
+        <h3>Овощной суп с фрикадельками</h3>
+        <div class="badges"><span>👧 любят дети</span><span>🌿 суп</span><span>🥶 можно заморозить</span></div>
+        <div class="nutrition"><b>🔥 550 / 410 / 500 ккал</b><b>БЖУ: Б 32 • Ж 15 • У 56</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>фарш курица/индейка</li><li>картофель</li><li>морковь</li><li>капуста</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Сформировать маленькие фрикадельки.</li><li>В кипящую воду добавить картофель и морковь.</li><li>Через 10 минут добавить фрикадельки.</li><li>Добавить капусту и варить до готовности.</li><li>В конце добавить зелень.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Суп хранится 2 дня.</p><p><b>Замена:</b> Фрикадельки → кусочки курицы.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BE%D0%B2%D0%BE%D1%89%D0%BD%D0%BE%D0%B9+%D1%81%D1%83%D0%BF+%D1%81+%D1%84%D1%80%D0%B8%D0%BA%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D0%BA%D0%B0%D0%BC%D0%B8+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-pink_salmon">
+      <div class="recipe-img"><img src="images/pink_salmon.jpg" alt="Горбуша с рисом и овощами"><div class="recipe-cat">Ужин</div></div>
+      <div class="recipe-info">
+        <p class="overline">35 мин · ≈ 230 ₽/порция</p>
+        <h3>Горбуша с рисом и овощами</h3>
+        <div class="badges"><span>🐟 рыба</span><span>🔥 высокий белок</span><span>🍋 красиво</span></div>
+        <div class="nutrition"><b>🔥 640 / 470 / 540 ккал</b><b>БЖУ: Б 38 • Ж 20 • У 62</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>горбуша</li><li>рис</li><li>кабачок</li><li>морковь</li><li>лимон</li><li>зелень</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Рыбу посолить, добавить лимон и зелень.</li><li>Завернуть в фольгу.</li><li>Запечь 18–20 минут при 190°C.</li><li>Рис сварить отдельно.</li><li>Овощи приготовить на пару.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Рыбные блюда хранить 1–2 дня.</p><p><b>Замена:</b> Горбуша → минтай/хек, если нужно сэкономить.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%B3%D0%BE%D1%80%D0%B1%D1%83%D1%88%D0%B0+%D0%B2+%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BA%D0%B5+%D1%81+%D1%80%D0%B8%D1%81%D0%BE%D0%BC+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article><article class="recipe-card" id="recipe-tuna_pasta">
+      <div class="recipe-img"><img src="images/tuna_pasta.jpg" alt="Паста с тунцом, томатами и зеленью"><div class="recipe-cat">Ужин</div></div>
+      <div class="recipe-info">
+        <p class="overline">15 мин · ≈ 160 ₽/порция</p>
+        <h3>Паста с тунцом, томатами и зеленью</h3>
+        <div class="badges"><span>⚡ 15 минут</span><span>🐟 рыба</span><span>👧 любят дети</span></div>
+        <div class="nutrition"><b>🔥 600 / 440 / 510 ккал</b><b>БЖУ: Б 34 • Ж 12 • У 78</b></div>
+        <div class="cols"><div><h4>Состав</h4><ul class="ingredients"><li>паста твердых сортов</li><li>тунец в собственном соку</li><li>томаты</li><li>зелень</li><li>йогурт</li></ul></div><div><h4>Пошагово</h4><ol class="steps"><li>Отварить пасту до al dente.</li><li>Слить жидкость с тунца.</li><li>Смешать пасту, тунец, томаты и зелень.</li><li>Добавить ложку йогурта вместо жирного соуса.</li><li>Подать теплой.</li></ol></div></div>
+        <div class="tips"><p><b>Хранение:</b> Лучше готовить в день подачи.</p><p><b>Замена:</b> Тунец → курица или фасоль.</p></div>
+        <a href="https://www.youtube.com/results?search_query=%D0%BF%D0%B0%D1%81%D1%82%D0%B0+%D1%81+%D1%82%D1%83%D0%BD%D1%86%D0%BE%D0%BC+%D0%B8+%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B0%D0%BC%D0%B8+%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82" target="_blank" class="yt">▶ Видео-рецепт</a>
+      </div>
+    </article></div></section>
+<section id="shopping"><div class="section-head"><div><span>Бюджет</span><h2>Закупка по неделям</h2></div></div><table class="shopping"><thead><tr><th>Период</th><th>Что купить</th><th>Ориентир</th></tr></thead><tbody><tr><td><b>Неделя 1</b><br><small>1–9 июня</small></td><td>курица 3 кг, индейка 1,2 кг, минтай 1,5 кг, фарш куриный 1 кг, яйца 25 шт, творог 2,5 кг, кефир/йогурт 4–5 л, гречка, рис, булгур, чечевица, овощи 10–12 кг, фрукты 5–6 кг</td><td>9 000–10 500 ₽</td></tr><tr><td><b>Неделя 2</b><br><small>10–15 июня</small></td><td>говядина 1,5 кг, индейка 1,5 кг, минтай 1 кг, курица для боулов, яйца 18 шт, творог 1,5 кг, рис/гречка, овощи 7–8 кг, фрукты 3–4 кг</td><td>6 500–8 000 ₽</td></tr><tr><td><b>Неделя 3</b><br><small>16–21 июня</small></td><td>курица 2 кг, фарш 1 кг, горбуша 1–1,2 кг, творог 2 кг, йогурт/кефир 4 л, рис, овощи 8–10 кг, фрукты/ягоды 4–5 кг</td><td>7 500–9 000 ₽</td></tr><tr><td><b>Неделя 4</b><br><small>22–27 июня</small></td><td>курица 2 кг, индейка 1,5 кг, тунец 3–4 банки, чечевица, рис, гречка, яйца 18 шт, йогурт/кефир 4 л, овощи 8–10 кг, фрукты 4–5 кг</td><td>6 500–8 000 ₽</td></tr><tr><td><b>Неделя 5</b><br><small>28–30 июня</small></td><td>фарш куриный 1 кг, минтай 1 кг, творог 1 кг, яйца 10 шт, булгур, картофель, овощи 4–5 кг, фрукты 2–3 кг</td><td>3 500–4 500 ₽</td></tr></tbody></table><div class="card" style="margin-top:18px"><h3>Как держаться около 32 000 ₽</h3><p>Минтай/хек чаще красной рыбы, курица по акции, сезонные овощи, замороженные ягоды, крупы большими пачками. Красную рыбу оставить 1–2 раза в месяц.</p></div></section>
+<p class="note">Фотографии лежат локально в папке images. Для YouTube‑кнопок нужен интернет. Часть фотографий используется как стилистически близкая иллюстрация блюд, но у каждого блюда отдельный локальный файл изображения.</p>
+</main></body></html>
